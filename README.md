@@ -42,3 +42,9 @@ El selector y las flechas permanecen visibles bajo la cabecera mientras se recor
 
 ## Accesos rápidos en la barra persistente (v6.1)
 Mientras se añaden productos, «Guardar / compartir» abre directamente el diálogo JSON sin volver al inicio; «Mis listas» vuelve arriba para acceder a las listas, importar y unir archivos. La exportación se habilita al añadir productos. Se conserva la ubicación en el catálogo al cerrar el diálogo.
+
+## v6.2: compartir sin buscar archivos
+- Compartir enlace, enviar directamente por WhatsApp y copiar enlace. El enlace contiene los datos de la lista en su fragmento, sin servidor ni cuenta. No está cifrado: compartir solo con quien se desee.
+- Al abrir un enlace, la lista se añade a la selección de importación; esta se conserva localmente hasta crear la lista conjunta o vaciar la selección. También se pueden pegar varios enlaces en el diálogo de unión.
+- Compartir TXT con contenido JSON idéntico; se admiten TXT y JSON al importar. Se conserva Guardar JSON y Compartir JSON si el navegador lo permite.
+- Si WhatsApp directo excede el límite preventivo de longitud, usar compartir enlace o copiar y pegar. La recepción requiere la versión actualizada.
